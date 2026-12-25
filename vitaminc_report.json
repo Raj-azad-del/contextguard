@@ -1,0 +1,2493 @@
+{
+  "NOT ENOUGH INFO": {
+    "precision": 0.30158730158730157,
+    "recall": 0.7125,
+    "f1-score": 0.42379182156133827,
+    "support": 80.0
+  },
+  "REFUTES": {
+    "precision": 0.4594594594594595,
+    "recall": 0.2463768115942029,
+    "f1-score": 0.32075471698113206,
+    "support": 138.0
+  },
+  "SUPPORTS": {
+    "precision": 0.5620437956204379,
+    "recall": 0.4230769230769231,
+    "f1-score": 0.4827586206896552,
+    "support": 182.0
+  },
+  "accuracy": 0.42,
+  "macro avg": {
+    "precision": 0.44103018555573303,
+    "recall": 0.4606512448903753,
+    "f1-score": 0.40910171974404186,
+    "support": 400.0
+  },
+  "weighted avg": {
+    "precision": 0.4745609008382731,
+    "recall": 0.42,
+    "f1-score": 0.41507391408455135,
+    "support": 400.0
+  },
+  "dataset": "tals/vitaminc",
+  "offsets": {
+    "train": [
+      0,
+      1000,
+      2500,
+      5000,
+      8000,
+      12000,
+      18000,
+      24000,
+      31000,
+      43000,
+      56000,
+      72000
+    ],
+    "validation": [
+      0,
+      1700,
+      3500,
+      6300
+    ]
+  },
+  "train_count": 1200,
+  "test_count": 400,
+  "train_distribution": {
+    "SUPPORTS": 590,
+    "NOT ENOUGH INFO": 245,
+    "REFUTES": 365
+  },
+  "test_distribution": {
+    "NOT ENOUGH INFO": 80,
+    "REFUTES": 138,
+    "SUPPORTS": 182
+  },
+  "majority_baseline_accuracy": 0.455,
+  "matrix_labels": [
+    "NOT ENOUGH INFO",
+    "REFUTES",
+    "SUPPORTS"
+  ],
+  "confusion_matrix": [
+    [
+      57,
+      7,
+      16
+    ],
+    [
+      60,
+      34,
+      44
+    ],
+    [
+      72,
+      33,
+      77
+    ]
+  ],
+  "held_out_predictions": [
+    {
+      "unique_id": "5ea2d97bc9e77c0009cda36d_1",
+      "row_index": 0,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ea2d97bc9e77c0009cda36d_2",
+      "row_index": 1,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ea2d97bc9e77c0009cda36d_3",
+      "row_index": 2,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ea2d97bc9e77c0009cda36d_4",
+      "row_index": 3,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cca539_1",
+      "row_index": 4,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cca539_2",
+      "row_index": 5,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cca539_3",
+      "row_index": 6,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cca539_4",
+      "row_index": 7,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9d4f_1",
+      "row_index": 8,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9d4f_2",
+      "row_index": 9,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9d4f_3",
+      "row_index": 10,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9d4f_4",
+      "row_index": 11,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbd3c_1",
+      "row_index": 12,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbd3c_2",
+      "row_index": 13,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbd3c_3",
+      "row_index": 14,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbd3c_4",
+      "row_index": 15,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb67c_1",
+      "row_index": 16,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb67c_2",
+      "row_index": 17,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb67c_3",
+      "row_index": 18,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb67c_4",
+      "row_index": 19,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4ad_1",
+      "row_index": 20,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4ad_2",
+      "row_index": 21,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4ad_3",
+      "row_index": 22,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4ad_4",
+      "row_index": 23,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4a5_1",
+      "row_index": 24,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4a5_2",
+      "row_index": 25,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4a5_3",
+      "row_index": 26,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb4a5_4",
+      "row_index": 27,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbd_1",
+      "row_index": 28,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbd_2",
+      "row_index": 29,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbd_3",
+      "row_index": 30,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbd_4",
+      "row_index": 31,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb38a_1",
+      "row_index": 32,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb38a_2",
+      "row_index": 33,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb38a_3",
+      "row_index": 34,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb38a_4",
+      "row_index": 35,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbe99_1",
+      "row_index": 36,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbe99_2",
+      "row_index": 37,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbe99_3",
+      "row_index": 38,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbe99_4",
+      "row_index": 39,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc211_1",
+      "row_index": 40,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc211_2",
+      "row_index": 41,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc211_3",
+      "row_index": 42,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc211_4",
+      "row_index": 43,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb6eb_1",
+      "row_index": 44,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb6eb_2",
+      "row_index": 45,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb6eb_3",
+      "row_index": 46,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb6eb_4",
+      "row_index": 47,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbb_1",
+      "row_index": 48,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbb_2",
+      "row_index": 49,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbb_3",
+      "row_index": 50,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9fbb_4",
+      "row_index": 51,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb303_1",
+      "row_index": 52,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb303_2",
+      "row_index": 53,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb303_3",
+      "row_index": 54,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932cc9e77c0008ccb303_4",
+      "row_index": 55,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9afe_1",
+      "row_index": 56,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9afe_2",
+      "row_index": 57,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9afe_3",
+      "row_index": 58,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9afe_4",
+      "row_index": 59,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc315_1",
+      "row_index": 60,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc315_2",
+      "row_index": 61,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc315_3",
+      "row_index": 62,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc315_4",
+      "row_index": 63,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb681_1",
+      "row_index": 64,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb681_2",
+      "row_index": 65,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb681_3",
+      "row_index": 66,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee3932dc9e77c0008ccb681_4",
+      "row_index": 67,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebe6f31c9e77c0008408e5a_1",
+      "row_index": 68,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebe6f31c9e77c0008408e5a_2",
+      "row_index": 69,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebe6f31c9e77c0008408e5a_3",
+      "row_index": 70,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebe6f31c9e77c0008408e5a_4",
+      "row_index": 71,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929584d_1",
+      "row_index": 72,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929584d_2",
+      "row_index": 73,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929584d_3",
+      "row_index": 74,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929584d_4",
+      "row_index": 75,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc084_1",
+      "row_index": 76,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc084_2",
+      "row_index": 77,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc084_3",
+      "row_index": 78,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccc084_4",
+      "row_index": 79,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc95af_1",
+      "row_index": 80,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc95af_2",
+      "row_index": 81,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc95af_3",
+      "row_index": 82,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc95af_4",
+      "row_index": 83,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee39329c9e77c0008cc9347_1",
+      "row_index": 84,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee39329c9e77c0008cc9347_2",
+      "row_index": 85,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee39329c9e77c0008cc9347_3",
+      "row_index": 86,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee39329c9e77c0008cc9347_4",
+      "row_index": 87,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9f24_1",
+      "row_index": 88,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9f24_2",
+      "row_index": 89,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9f24_3",
+      "row_index": 90,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee3932bc9e77c0008cc9f24_4",
+      "row_index": 91,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbcf3_1",
+      "row_index": 92,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbcf3_2",
+      "row_index": 93,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbcf3_3",
+      "row_index": 94,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee393b6c9e77c0008ccbcf3_4",
+      "row_index": 95,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9bfc_1",
+      "row_index": 96,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9bfc_2",
+      "row_index": 97,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9bfc_3",
+      "row_index": 98,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ee3932ac9e77c0008cc9bfc_4",
+      "row_index": 99,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92262_3",
+      "row_index": 1700,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92262_4",
+      "row_index": 1701,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92264_1",
+      "row_index": 1702,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92264_2",
+      "row_index": 1703,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92264_3",
+      "row_index": 1704,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92264_4",
+      "row_index": 1705,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92277_1",
+      "row_index": 1706,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92277_2",
+      "row_index": 1707,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227b_1",
+      "row_index": 1708,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227b_2",
+      "row_index": 1709,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227b_3",
+      "row_index": 1710,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227b_4",
+      "row_index": 1711,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227d_1",
+      "row_index": 1712,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227d_2",
+      "row_index": 1713,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227f_1",
+      "row_index": 1714,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9227f_2",
+      "row_index": 1715,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92282_1",
+      "row_index": 1716,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92282_2",
+      "row_index": 1717,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92282_3",
+      "row_index": 1718,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92282_4",
+      "row_index": 1719,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92283_1",
+      "row_index": 1720,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92283_2",
+      "row_index": 1721,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92283_3",
+      "row_index": 1722,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92283_4",
+      "row_index": 1723,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92286_1",
+      "row_index": 1724,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92286_2",
+      "row_index": 1725,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92286_3",
+      "row_index": 1726,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92286_4",
+      "row_index": 1727,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9228f_1",
+      "row_index": 1728,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9228f_2",
+      "row_index": 1729,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9228f_3",
+      "row_index": 1730,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d9228f_4",
+      "row_index": 1731,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92299_1",
+      "row_index": 1732,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d92299_2",
+      "row_index": 1733,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922b9_1",
+      "row_index": 1734,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922b9_2",
+      "row_index": 1735,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922c3_1",
+      "row_index": 1736,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922c3_2",
+      "row_index": 1737,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922d3_1",
+      "row_index": 1738,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922d3_2",
+      "row_index": 1739,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922d3_3",
+      "row_index": 1740,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922d3_4",
+      "row_index": 1741,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922d7_1",
+      "row_index": 1742,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29882c9e77c0008d922d7_2",
+      "row_index": 1743,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922db_1",
+      "row_index": 1744,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922db_2",
+      "row_index": 1745,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922dd_1",
+      "row_index": 1746,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922dd_2",
+      "row_index": 1747,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922df_1",
+      "row_index": 1748,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922df_2",
+      "row_index": 1749,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922df_3",
+      "row_index": 1750,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922df_4",
+      "row_index": 1751,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922e0_1",
+      "row_index": 1752,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922e0_2",
+      "row_index": 1753,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922e0_3",
+      "row_index": 1754,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922e0_4",
+      "row_index": 1755,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f4_1",
+      "row_index": 1756,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f4_2",
+      "row_index": 1757,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f4_3",
+      "row_index": 1758,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f4_4",
+      "row_index": 1759,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f7_1",
+      "row_index": 1760,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f7_2",
+      "row_index": 1761,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f8_1",
+      "row_index": 1762,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922f8_2",
+      "row_index": 1763,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922fc_1",
+      "row_index": 1764,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922fc_2",
+      "row_index": 1765,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922fc_3",
+      "row_index": 1766,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922fc_4",
+      "row_index": 1767,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922ff_1",
+      "row_index": 1768,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922ff_2",
+      "row_index": 1769,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922ff_3",
+      "row_index": 1770,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d922ff_4",
+      "row_index": 1771,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92323_1",
+      "row_index": 1772,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92323_2",
+      "row_index": 1773,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92323_3",
+      "row_index": 1774,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92323_4",
+      "row_index": 1775,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92374_1",
+      "row_index": 1776,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92374_2",
+      "row_index": 1777,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92374_3",
+      "row_index": 1778,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92374_4",
+      "row_index": 1779,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92383_1",
+      "row_index": 1780,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92383_2",
+      "row_index": 1781,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92383_3",
+      "row_index": 1782,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92383_4",
+      "row_index": 1783,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92387_1",
+      "row_index": 1784,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92387_2",
+      "row_index": 1785,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92387_3",
+      "row_index": 1786,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92387_4",
+      "row_index": 1787,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92390_1",
+      "row_index": 1788,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92390_2",
+      "row_index": 1789,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92390_3",
+      "row_index": 1790,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92390_4",
+      "row_index": 1791,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92392_1",
+      "row_index": 1792,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92392_2",
+      "row_index": 1793,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92392_3",
+      "row_index": 1794,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92392_4",
+      "row_index": 1795,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92393_2",
+      "row_index": 1796,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d92393_3",
+      "row_index": 1797,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d923aa_1",
+      "row_index": 1798,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29883c9e77c0008d923aa_2",
+      "row_index": 1799,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93952_2",
+      "row_index": 3500,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93952_3",
+      "row_index": 3501,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93952_4",
+      "row_index": 3502,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93955_1",
+      "row_index": 3503,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93955_2",
+      "row_index": 3504,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93955_3",
+      "row_index": 3505,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93955_4",
+      "row_index": 3506,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93956_1",
+      "row_index": 3507,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93956_2",
+      "row_index": 3508,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93956_3",
+      "row_index": 3509,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93956_4",
+      "row_index": 3510,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93966_1",
+      "row_index": 3511,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93966_2",
+      "row_index": 3512,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93966_3",
+      "row_index": 3513,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93966_4",
+      "row_index": 3514,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93967_1",
+      "row_index": 3515,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93967_2",
+      "row_index": 3516,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93967_3",
+      "row_index": 3517,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93967_4",
+      "row_index": 3518,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93977_1",
+      "row_index": 3519,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93977_2",
+      "row_index": 3520,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93977_3",
+      "row_index": 3521,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93977_4",
+      "row_index": 3522,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93978_1",
+      "row_index": 3523,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93978_2",
+      "row_index": 3524,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93978_3",
+      "row_index": 3525,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93978_4",
+      "row_index": 3526,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397c_1",
+      "row_index": 3527,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397c_2",
+      "row_index": 3528,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397c_3",
+      "row_index": 3529,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397c_4",
+      "row_index": 3530,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397d_1",
+      "row_index": 3531,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397d_2",
+      "row_index": 3532,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397d_3",
+      "row_index": 3533,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397d_4",
+      "row_index": 3534,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397e_1",
+      "row_index": 3535,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9397e_2",
+      "row_index": 3536,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93980_1",
+      "row_index": 3537,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93980_2",
+      "row_index": 3538,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93980_3",
+      "row_index": 3539,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93980_4",
+      "row_index": 3540,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93989_1",
+      "row_index": 3541,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93989_2",
+      "row_index": 3542,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93989_3",
+      "row_index": 3543,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d93989_4",
+      "row_index": 3544,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398a_1",
+      "row_index": 3545,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398a_2",
+      "row_index": 3546,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398a_3",
+      "row_index": 3547,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398a_4",
+      "row_index": 3548,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398c_1",
+      "row_index": 3549,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398c_2",
+      "row_index": 3550,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398c_3",
+      "row_index": 3551,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d9398c_4",
+      "row_index": 3552,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939a3_1",
+      "row_index": 3553,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939a3_2",
+      "row_index": 3554,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939a3_3",
+      "row_index": 3555,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939a3_4",
+      "row_index": 3556,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939b9_1",
+      "row_index": 3557,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939b9_2",
+      "row_index": 3558,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939b9_3",
+      "row_index": 3559,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939b9_4",
+      "row_index": 3560,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ba_1",
+      "row_index": 3561,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ba_2",
+      "row_index": 3562,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ba_3",
+      "row_index": 3563,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ba_4",
+      "row_index": 3564,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ca_1",
+      "row_index": 3565,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ca_2",
+      "row_index": 3566,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ca_3",
+      "row_index": 3567,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ca_4",
+      "row_index": 3568,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939cb_1",
+      "row_index": 3569,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939cb_2",
+      "row_index": 3570,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939cb_3",
+      "row_index": 3571,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939cb_4",
+      "row_index": 3572,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d1_1",
+      "row_index": 3573,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d1_2",
+      "row_index": 3574,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d6_1",
+      "row_index": 3575,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d6_2",
+      "row_index": 3576,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d6_3",
+      "row_index": 3577,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d6_4",
+      "row_index": 3578,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d7_1",
+      "row_index": 3579,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d7_2",
+      "row_index": 3580,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d7_3",
+      "row_index": 3581,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939d7_4",
+      "row_index": 3582,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939db_1",
+      "row_index": 3583,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939db_2",
+      "row_index": 3584,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939dd_1",
+      "row_index": 3585,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939dd_2",
+      "row_index": 3586,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939dd_3",
+      "row_index": 3587,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939dd_4",
+      "row_index": 3588,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939e3_1",
+      "row_index": 3589,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939e3_2",
+      "row_index": 3590,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939e6_1",
+      "row_index": 3591,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ea_1",
+      "row_index": 3592,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ea_2",
+      "row_index": 3593,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ea_3",
+      "row_index": 3594,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939ea_4",
+      "row_index": 3595,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939f4_1",
+      "row_index": 3596,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939f4_2",
+      "row_index": 3597,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939f4_3",
+      "row_index": 3598,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5eb29888c9e77c0008d939f4_4",
+      "row_index": 3599,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586b_2",
+      "row_index": 6300,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586c_1",
+      "row_index": 6301,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586c_2",
+      "row_index": 6302,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586d_1",
+      "row_index": 6303,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586d_2",
+      "row_index": 6304,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586d_3",
+      "row_index": 6305,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586d_4",
+      "row_index": 6306,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586e_1",
+      "row_index": 6307,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586e_2",
+      "row_index": 6308,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586f_1",
+      "row_index": 6309,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929586f_2",
+      "row_index": 6310,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295871_1",
+      "row_index": 6311,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295871_2",
+      "row_index": 6312,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295872_1",
+      "row_index": 6313,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295872_2",
+      "row_index": 6314,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295874_1",
+      "row_index": 6315,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295874_2",
+      "row_index": 6316,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295874_3",
+      "row_index": 6317,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295874_4",
+      "row_index": 6318,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295877_1",
+      "row_index": 6319,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295877_2",
+      "row_index": 6320,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295877_3",
+      "row_index": 6321,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295877_4",
+      "row_index": 6322,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295878_1",
+      "row_index": 6323,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295878_2",
+      "row_index": 6324,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295878_3",
+      "row_index": 6325,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295878_4",
+      "row_index": 6326,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295879_1",
+      "row_index": 6327,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295879_2",
+      "row_index": 6328,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295879_3",
+      "row_index": 6329,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295879_4",
+      "row_index": 6330,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587b_1",
+      "row_index": 6331,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587b_2",
+      "row_index": 6332,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587b_3",
+      "row_index": 6333,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587b_4",
+      "row_index": 6334,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587c_1",
+      "row_index": 6335,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587c_2",
+      "row_index": 6336,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587d_1",
+      "row_index": 6337,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587d_2",
+      "row_index": 6338,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587d_3",
+      "row_index": 6339,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587d_4",
+      "row_index": 6340,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587e_1",
+      "row_index": 6341,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587e_2",
+      "row_index": 6342,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587e_3",
+      "row_index": 6343,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929587e_4",
+      "row_index": 6344,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295880_1",
+      "row_index": 6345,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295880_2",
+      "row_index": 6346,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295880_3",
+      "row_index": 6347,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295880_4",
+      "row_index": 6348,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295883_1",
+      "row_index": 6349,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295883_2",
+      "row_index": 6350,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295883_3",
+      "row_index": 6351,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295883_4",
+      "row_index": 6352,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295884_1",
+      "row_index": 6353,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295884_2",
+      "row_index": 6354,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295888_1",
+      "row_index": 6355,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295888_2",
+      "row_index": 6356,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295888_3",
+      "row_index": 6357,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295888_4",
+      "row_index": 6358,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295889_1",
+      "row_index": 6359,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295889_2",
+      "row_index": 6360,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295889_3",
+      "row_index": 6361,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295889_4",
+      "row_index": 6362,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588a_1",
+      "row_index": 6363,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588a_2",
+      "row_index": 6364,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588a_3",
+      "row_index": 6365,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588a_4",
+      "row_index": 6366,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588b_1",
+      "row_index": 6367,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588b_2",
+      "row_index": 6368,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588b_3",
+      "row_index": 6369,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588b_4",
+      "row_index": 6370,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588c_1",
+      "row_index": 6371,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588c_2",
+      "row_index": 6372,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588d_1",
+      "row_index": 6373,
+      "expected": "SUPPORTS",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588d_2",
+      "row_index": 6374,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588d_3",
+      "row_index": 6375,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588d_4",
+      "row_index": 6376,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588e_1",
+      "row_index": 6377,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588e_2",
+      "row_index": 6378,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588e_3",
+      "row_index": 6379,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929588e_4",
+      "row_index": 6380,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295890_1",
+      "row_index": 6381,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295890_2",
+      "row_index": 6382,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295891_1",
+      "row_index": 6383,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295891_2",
+      "row_index": 6384,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295893_1",
+      "row_index": 6385,
+      "expected": "NOT ENOUGH INFO",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295893_2",
+      "row_index": 6386,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295894_1",
+      "row_index": 6387,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295894_2",
+      "row_index": 6388,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295894_3",
+      "row_index": 6389,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295894_4",
+      "row_index": 6390,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295898_1",
+      "row_index": 6391,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295898_2",
+      "row_index": 6392,
+      "expected": "REFUTES",
+      "predicted": "REFUTES"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295898_3",
+      "row_index": 6393,
+      "expected": "REFUTES",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c0009295898_4",
+      "row_index": 6394,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929589a_1",
+      "row_index": 6395,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929589a_2",
+      "row_index": 6396,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929589a_3",
+      "row_index": 6397,
+      "expected": "REFUTES",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c000929589a_4",
+      "row_index": 6398,
+      "expected": "SUPPORTS",
+      "predicted": "NOT ENOUGH INFO"
+    },
+    {
+      "unique_id": "5ebbf32bc9e77c00092958a0_1",
+      "row_index": 6399,
+      "expected": "SUPPORTS",
+      "predicted": "SUPPORTS"
+    }
+  ]
+}

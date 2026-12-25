@@ -1,0 +1,20 @@
+[
+  {
+    "id": "demo-1",
+    "text": "The defect rate fell by 8%.",
+    "source_url": "",
+    "provenance": "verified"
+  },
+  {
+    "id": "demo-2",
+    "text": "Late-night screen use is associated with poor sleep.",
+    "source_url": "",
+    "provenance": "verified"
+  },
+  {
+    "id": "demo-3",
+    "text": "Plastic bags are banned only in schools.",
+    "source_url": "",
+    "provenance": "verified"
+  }
+]
