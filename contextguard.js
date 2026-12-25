@@ -1,5 +1,4 @@
 const main = document.querySelector('#main');
-const params = new URLSearchParams(location.search);
 const page = location.pathname.replace(/\/$/, '') || '/';
 const html = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const link = value => {
@@ -506,7 +505,7 @@ function adminPage(route) {
     redraw(); return;
   }
   const metrics = values => `<div class="tiles">${values.map(([name,value])=>`<div class="card pad"><strong class="muted">${name}</strong><h3>${value}</h3></div>`).join('')}</div>`;
-  if (key==='overview') content.innerHTML = card('Operations summary','<p>Latest reported activity and the versions serving the analysis workflow.</p>','data-operations')+metrics([['Total analyses',84],['Completed',78],['Failed',0],['Pending',6],['Trusted sources',7],['Datasets',3]])+`<div class="pair">${card('Analysis outcomes',distribution()+'<hr><h4>Uncertain outcomes</h4>'+properties([['Insufficient evidence',4],['Conflicting evidence',2]]))}<div class="stack">${card('Active versions',properties([['Active model version','Illustrative transformer · sample-3'],['FAISS index status','Ready']]))}${card('Service availability',properties(sampleServices))}</div></div>`;
+  if (key==='overview') content.innerHTML = card('Operations summary','<p>Latest reported activity and the versions serving the analysis workflow.</p>')+metrics([['Total analyses',84],['Completed',78],['Failed',0],['Pending',6],['Trusted sources',7],['Datasets',3]])+`<div class="pair">${card('Analysis outcomes',distribution()+'<hr><h4>Uncertain outcomes</h4>'+properties([['Insufficient evidence',4],['Conflicting evidence',2]]))}<div class="stack">${card('Active versions',properties([['Active model version','Illustrative transformer · sample-3'],['FAISS index status','Ready']]))}${card('Service availability',properties(sampleServices))}</div></div>`;
   if (key==='capabilities') content.innerHTML = `<div class="pair">${card('API and input limits',properties([['API version','sample-1'],['Supported inputs','text, headline, url, image'],['Maximum upload','10,485,760 bytes'],['Accepted upload types','image/png, image/jpeg'],['Index status','Ready']]))}${card('Reported capabilities',properties([...sampleServices,...['Administrative reads','Corpus management','Dataset management','Model training','Model activation','Index rebuild','Operational logs'].map(label=>[label,'Unavailable'])]))}</div>`;
   if (key==='evaluation'||key==='retrieval') {
     const retrieval=key==='retrieval';

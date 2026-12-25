@@ -8,7 +8,6 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 from time import sleep
 
-import numpy as np
 from sklearn.metrics import classification_report, confusion_matrix
 from sklearn.neural_network import MLPClassifier
 from train_head import ENCODER, features, predict
